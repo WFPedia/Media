@@ -1,0 +1,9 @@
+# Only published media and the server configuration belong in the build.
+**
+!nginx.conf
+!**/*.webp
+!**/*.png
+!**/*.gif
+!**/*.webm
+**/.*
+**/.*/**

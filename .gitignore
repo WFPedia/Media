@@ -1,0 +1,25 @@
+# Local environment and deployment credentials
+.env
+.env.*
+.dev.vars*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+.npmrc
+.wrangler/
+.vercel/
+
+# Editors and generated files
+.idea/
+.vscode/
+.codex/
+.agents/
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+*.zip
+*.7z
+*.tar.gz
