@@ -2,6 +2,12 @@
 
 This repository contains the screenshots, maps, animations and videos used in [WFPedia’s Warframe guides](https://wfpedia.com/). Guide text and site components live in [WFPedia/Site](https://github.com/WFPedia/Site).
 
+## Where to submit changes
+
+Submit screenshots, maps and clips here in **WFPedia/Media**. Use a branch or fork and open a pull request against `main`. Once the media change is approved and merged, verify the live CDN URL before merging the corresponding guide change in [WFPedia/Site](https://github.com/WFPedia/Site).
+
+Merging to `main` starts [Publish main](https://github.com/WFPedia/Media/actions/workflows/publish.yml). It forwards changed files to the production branch. Hosting then deploys the update separately. A green run confirms synchronization. Check the live URL to verify deployment. Changes under `.github/` stay here. Avoid CI-skip markers in commit messages. If a publish run is missed, a maintainer can run it again on `main`.
+
 ## Link an asset
 
 Append the repository path to `https://cdn.wfpedia.com/`. Match the filename’s case, include the extension and encode spaces as `%20`. This Markdown embeds [the Index rewards table](index/IndexPoints.webp) in a guide.
